@@ -265,13 +265,9 @@ Projeto desenvolvido durante a formação em Node.js da DIO, explorando lógica 
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=sleeperCoderZzZ&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a0b2e&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" height="165" alt="GitHub Stats" />
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 
 <img src="https://streak-stats.demolab.com/?user=sleeperCoderZzZ&hide_border=true&background=1a0b2e&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=e9d5ff&dates=e9d5ff&currStreakNum=e9d5ff&sideNums=e9d5ff" height="165" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sleeperCoderZzZ&layout=compact&hide_border=true&bg_color=1a0b2e&title_color=c084fc&text_color=e9d5ff" alt="Top Languages" />
 
 </div>
 
