@@ -277,9 +277,7 @@ Projeto desenvolvido durante a formação em Node.js da DIO, explorando lógica 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sleeperCoderZzZ&bg_color=1a0b2e&color=c084fc&line=a855f7&point=e9d5ff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-
-<img src="./trophy.svg" alt="GitHub Trophies" />
+<img src="./github-activity.svg" alt="Contribution Activity" width="100%" />
 
 </div>
 
