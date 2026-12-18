@@ -16,22 +16,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Cartão 1: perfil, atividade, comunidade e repositórios
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: sleeperCoderZzZ
           template: classic
+          repositories_affiliations: owner   # só repositórios próprios, sem os da organização
           config_timezone: America/Sao_Paulo
           filename: github-metrics.svg
           committer_message: "chore: atualiza métricas do perfil [skip ci]"
           base: header, activity, community, repositories
 
       # Cartão 2: linguagens mais usadas
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: sleeperCoderZzZ
           template: classic
+          repositories_affiliations: owner   # só repositórios próprios, sem os da organização
           config_timezone: America/Sao_Paulo
           filename: github-languages.svg
           committer_message: "chore: atualiza linguagens do perfil [skip ci]"
@@ -42,11 +44,12 @@ jobs:
           plugin_languages_limit: 8
 
       # Cartão 3: calendário de contribuições do último ano (substitui o Activity Graph)
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: sleeperCoderZzZ
           template: classic
+          repositories_affiliations: owner   # só repositórios próprios, sem os da organização
           config_timezone: America/Sao_Paulo
           filename: github-activity.svg
           committer_message: "chore: atualiza atividade do perfil [skip ci]"
