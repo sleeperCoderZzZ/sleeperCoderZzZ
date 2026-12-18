@@ -1,0 +1,33 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia às 03:00 UTC
+  workflow_dispatch:       # permite rodar manualmente em Actions > Run workflow
+  push:
+    branches: [main]
+    paths: [".github/workflows/metrics.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # Secret criado em Settings > Secrets and variables > Actions
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: sleeperCoderZzZ
+          template: classic
+          base: header, activity, community, repositories, metrics
+          filename: github-metrics.svg
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          config_display: large
+          config_timezone: America/Sao_Paulo
+          commit_message: "chore: atualiza métricas do perfil [skip ci]"
