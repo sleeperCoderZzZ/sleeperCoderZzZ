@@ -41,23 +41,7 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
 
-      # Cartão 3: conquistas (substitui o serviço externo de troféus)
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: sleeperCoderZzZ
-          template: classic
-          config_timezone: America/Sao_Paulo
-          filename: github-achievements.svg
-          committer_message: "chore: atualiza conquistas do perfil [skip ci]"
-          base: ""
-          plugins_errors_fatal: yes   # temporário: mostra o erro real do plugin no log
-          plugin_achievements: yes
-          plugin_achievements_threshold: C
-          plugin_achievements_secrets: no
-          plugin_achievements_display: compact
-
-      # Cartão 4: calendário de contribuições do último ano (substitui o Activity Graph)
+      # Cartão 3: calendário de contribuições do último ano (substitui o Activity Graph)
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
