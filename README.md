@@ -267,6 +267,8 @@ Projeto desenvolvido durante a formação em Node.js da DIO, explorando lógica 
 
 <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 
+<img src="./github-languages.svg" alt="Top Languages" width="100%" />
+
 <img src="https://streak-stats.demolab.com/?user=sleeperCoderZzZ&hide_border=true&background=1a0b2e&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=e9d5ff&dates=e9d5ff&currStreakNum=e9d5ff&sideNums=e9d5ff" height="165" alt="GitHub Streak" />
 
 </div>
